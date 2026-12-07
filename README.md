@@ -26,6 +26,10 @@ A beginner-friendly Python console application to manage student marks and acade
 
 1. Download or clone this repository.
 2. Open the project folder.
+
+   ---
+Copyright © 2026. All rights reserved.
+   
    ---
 
 Copyright © 2026 [SRIVAISHNAVI B M]. All rights reserved.
