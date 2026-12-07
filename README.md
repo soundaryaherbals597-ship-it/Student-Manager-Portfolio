@@ -26,8 +26,11 @@ A beginner-friendly Python console application to manage student marks and acade
 
 1. Download or clone this repository.
 2. Open the project folder.
-3. Run `main.py` using Python.
-4. Follow the menu displayed in the terminal.
+   ---
+
+Copyright © 2026 [SRIVAISHNAVI B M]. All rights reserved.
+4. Run `main.py` using Python.
+5. Follow the menu displayed in the terminal.
 
 ## Project Files
 
